@@ -2,7 +2,7 @@
 
 **DeshiFuel** is a 100% Python health and nutrition web app built specifically for Bangladeshi meals and everyday dietary habits. It combines a simple daily meal & hydration tracker with an AI-powered **Healthy Meal Picker** using Google's Gemini API.
 
-> **Live Demo:** https://deshi-fuel.onrender.com *(replace with your exact Render URL if different)*
+> **Live Demo:** https://deshi-fuel.onrender.com 
 
 ---
 
